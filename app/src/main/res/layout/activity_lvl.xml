@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/backgrounda"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <!-- Score Section -->
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wins: 0, Losses: 0, Draws: 0"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="200dp" />
+    <!-- Choose Color Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Color"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="96dp"
+        android:layout_marginTop="16dp">
+
+        <ImageButton
+            android:id="@+id/buttonWhite"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:scaleType="fitCenter"
+            android:src="@drawable/light_king_piece_pressed"
+            android:layout_marginRight="16dp" />
+
+        <ImageButton
+            android:id="@+id/buttonBlack"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dark_king_piece" />
+    </LinearLayout>
+
+    <!-- Buttons Section -->
+    <Button
+        android:id="@+id/btnEasy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="lvl : Easy"
+        android:background="@drawable/button_background"
+        app:backgroundTint="@null"
+        tools:ignore="HardcodedText" />
+    <Button
+        android:id="@+id/btnMedium"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="lvl : Medium"
+        android:background="@drawable/button_background"
+        app:backgroundTint="@null"
+        tools:ignore="HardcodedText" />
+    <Button
+        android:id="@+id/btnHard"
+        android:background="@drawable/button_background"
+        app:backgroundTint="@null"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="lvl : Hard"
+        tools:ignore="HardcodedText" />
+
+
+</LinearLayout>

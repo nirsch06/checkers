@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/backgroundboard"
+    android:layout_height="match_parent">
+
+    <!-- Surrender Button (Top) -->
+    <Button
+        android:id="@+id/buttonSurrenderTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:rotation="180"
+        android:background="@drawable/button_background"
+        app:backgroundTint="@null"
+    android:text="Surrender" />
+
+    <GridLayout
+        android:id="@+id/gameBoard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:columnCount="8"
+        android:rowCount="8" />
+
+    <!-- Surrender Button (Bottom) -->
+    <Button
+        android:id="@+id/buttonSurrenderBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="12dp"
+        android:background="@drawable/button_background"
+        app:backgroundTint="@null"
+        android:text="Surrender" />
+
+
+</RelativeLayout>

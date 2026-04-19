@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvTotalGames"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Games: "
+            android:textColor="@color/green"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvTotalWins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Wins: "
+            android:textColor="@color/green"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvTotalLosses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Losses: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvDraws"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Draws: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvWinPercentage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Win Percentage: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvWinsInBlack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wins in Black: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvWinsInWhite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wins in White: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGamesAsBlack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Games as Black: "
+            android:textColor="@color/green"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvGamesAsWhite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Games as White: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvCurrentWinStreak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Win Streak: "
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvHighestWinStreak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Highest Win Streak: "
+            android:textColor="@color/green"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:textColor="@color/green"
+            android:id="@+id/tvFavoriteColor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Favorite Color: "
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game History:"
+            android:textStyle="bold"
+            android:textColor="@color/green"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:textColor="@color/green"
+            android:id="@+id/llGameHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp" />
+    </LinearLayout>
+</ScrollView>

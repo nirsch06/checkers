@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386967164552",
+    "project_id": "checkersgameonline-38a3d",
+    "storage_bucket": "checkersgameonline-38a3d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386967164552:android:bd00ceb9833400c90d313d",
+        "android_client_info": {
+          "package_name": "com.example.checkergame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzuWIZrv4jGl2LJBR1b42bk1kM9P7FBSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

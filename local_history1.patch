@@ -1,0 +1,53 @@
+Index: app/src/main/java/com/example/checkergame/OnlineGameScreen.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/java/com/example/checkergame/OnlineGameScreen.java b/app/src/main/java/com/example/checkergame/OnlineGameScreen.java
+--- a/app/src/main/java/com/example/checkergame/OnlineGameScreen.java	
++++ b/app/src/main/java/com/example/checkergame/OnlineGameScreen.java	(date 1713210706530)
+@@ -505,7 +505,7 @@
+ 
+                 gameRef.update(moveData)
+                         .addOnSuccessListener(aVoid -> {
+-                            
++
+                             moveData.put("fromRow", FieldValue.delete());
+                             moveData.put("fromCol", FieldValue.delete());
+                             moveData.put("toRow", FieldValue.delete());
+Index: app/src/main/java/com/example/checkergame/ChooseOnlineActivity.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/java/com/example/checkergame/ChooseOnlineActivity.java b/app/src/main/java/com/example/checkergame/ChooseOnlineActivity.java
+--- a/app/src/main/java/com/example/checkergame/ChooseOnlineActivity.java	
++++ b/app/src/main/java/com/example/checkergame/ChooseOnlineActivity.java	(date 1713619805232)
+@@ -102,7 +102,7 @@
+                             createGameServer(gameCode);
+                         }
+                     } else {
+-                        // Error occurred while accessing Firestore
++                        // Error occurrzed while accessing Firestore
+                         Toast.makeText(ChooseOnlineActivity.this, "Error accessing game server: " + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
+                     }
+                 });
+Index: app/google-services.json
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/google-services.json b/app/google-services.json
+--- a/app/google-services.json	
++++ b/app/google-services.json	(date 1713619790253)
+@@ -1,8 +1,8 @@
+ {
+   "project_info": {
+     "project_number": "386967164552",
+-    "project_id": "checkersgameonline-38a3d",
+-    "storage_bucket": "checkersgameonline-38a3d.appspot.com"
++    "project_id": "checkersGameOnline-38a3d",
++    "storage_bucket": "checkersGameOnline-38a3d.appspot.com"
+   },
+   "client": [
+     {

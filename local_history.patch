@@ -1,0 +1,25 @@
+Index: app/src/main/res/layout/activity_main.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/res/layout/activity_main.xml b/app/src/main/res/layout/activity_main.xml
+--- a/app/src/main/res/layout/activity_main.xml	
++++ b/app/src/main/res/layout/activity_main.xml	(date 1710558050684)
+@@ -11,12 +11,11 @@
+ 
+     <ImageButton
+         android:id="@+id/startImgButton"
+-        android:layout_width="wrap_content"
+-        android:layout_height="wrap_content"
++        android:layout_width="match_parent"
++        android:layout_height="match_parent"
+         android:background="@android:color/transparent"
++        android:scaleType="fitCenter"
++
+         android:src="@drawable/start"
+-        android:layout_centerInParent="true"
+-        android:scaleType="center"
+-
+         tools:ignore="HardcodedText" />
+ </RelativeLayout>

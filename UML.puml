@@ -1,0 +1,147 @@
+@startuml
+class com.example.modle.Move {
+- int sourceRow
+- int sourceCol
+- int targetRow
+- int targetCol
+- boolean isCapture
++ boolean getIsCapture()
++ int getSourceRow()
++ void setSourceRow(int)
++ int getSourceCol()
++ void setSourceCol(int)
++ int getTargetRow()
++ void setTargetRow(int)
++ int getTargetCol()
++ void setTargetCol(int)
++ String toString()
+}
+
+
+class com.example.modle.PawnInfo {
++ {static} int COLOR_BLACK
++ {static} int COLOR_WHITE
+- int row
+- int col
+- int pieceResource
+- boolean isKing
++ int getRow()
++ void setRow(int)
++ int getCol()
++ void setCol(int)
++ int getPieceResource()
++ void setPieceResource(int)
++ boolean isKing()
++ void setKing(boolean)
++ int getPawnColor()
+}
+
+
+class com.example.modle.Board {
++ {static} int BOARD_SIZE
+- boolean mustCapture
+- List<ImageView> validMoveCells
+~ boolean CurrentPieceIsking
+- ImageView previousSelectedPawn
+- int currentPlayer
+- ImageView[][] cells
+- int[][] cellBackgroundColors
+- int winner
+- int diraction
+- int[][] initializeCellBackgroundColors()
++ void onClick(ImageView)
++ boolean hasPawns(int)
++ boolean hasMoves(int)
+- boolean isValidCell(int,int)
++ boolean hasPawn(ImageView)
++ ImageView[][] getCells()
++ boolean hasCaptureMoves(ImageView,boolean)
++ boolean hasValidMove(ImageView,boolean)
+- void resetAvailableMoves()
+- void highlightValidMoves(ImageView,boolean)
+- void highlightCaptureMoves(ImageView,boolean)
++ int getPressedPieceResource(int)
++ int getPressedKingPieceResource(int)
++ int getKingPieceResource(int)
+- void capturePawn(ImageView,boolean)
+- void movePawnToCell(ImageView,boolean)
++ void switchPlayer()
++ Move[] getMoves()
+- ImageView getCaptureMoves(ImageView,boolean)
+- ImageView getValidMove(ImageView,boolean)
++ int getWinner()
++ void setWinner(int)
++ int getCurrentPlayer()
++ boolean isTerminal()
++ void setCurrentPlayer(int)
++ boolean getMustCapture()
++ void setMustCapture(boolean)
+}
+
+
+class com.example.modle.CheckersAI {
+- Board board
+- int currentPlayer
+- int depthStrong
+- Random random
+- int BOARD_SIZE
++ Move generateMove(Board)
+- Pair<Integer,Move> minimax(GameState,int,int,int,boolean)
+- int evaluate(GameState)
+- Move randomMove(Move[])
++ Move generateMoveMustCapture(ImageView,Boolean)
+- Move getMovesMustCapture(ImageView,Boolean)
+- ImageView getCaptureMoves(ImageView,boolean)
+- boolean isValidCell(int,int)
+}
+
+
+class com.example.modle.ExampleInstrumentedTest {
++ void useAppContext()
+}
+
+class com.example.modle.GameState {
+- {static} int EMPTY
+- {static} int PLAYER1_PAWN
+- {static} int PLAYER2_PAWN
+- {static} int PLAYER1_KING
+- {static} int PLAYER2_KING
+- {static} int BOARD_SIZE
+- int[][] cells
+- int currentPlayer
++ boolean isTerminal()
++ Move[] getMoves()
++ GameState applyMove(Move)
+- int[][] copyCells(int[][])
++ boolean hasMoves(int)
++ boolean hasPawns(int)
++ Move getCaptureMove(int,int,boolean)
++ Move getValidMove(int,int,boolean)
+- boolean isValidCell(int,int)
++ boolean hasPawn(int)
++ boolean hasValidMove(int,int,boolean)
++ boolean hasCaptureMoves(int,int,boolean)
++ int countPawns(int)
++ int countKings(int)
++ boolean hasCaptureMoves(int)
+- int getColor(int)
+- boolean isKing(int)
+- int getPlayerColor(int)
++ void logBoardState()
++ int[][] getCells()
++ void setCells(int[][])
++ int getCurrentPlayer()
++ void setCurrentPlayer(int)
+}
+
+
+class com.example.modle.ExampleUnitTest {
++ void addition_isCorrect()
+}
+
+class com.example.modle.BestMove {
+~ double score
+~ Move move
+}
+
+@enduml

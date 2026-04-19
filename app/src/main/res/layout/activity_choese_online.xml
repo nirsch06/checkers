@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/backgrounda"> <!-- Set your desired color here -->
+
+    <!-- Your existing layout content here -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="100dp"
+        android:gravity="center">
+
+        <EditText
+            android:id="@+id/gameCodeEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/black"
+            android:textColor="@android:color/black"
+            android:hint="Enter Game Code"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/createGameButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Game"
+            android:background="@drawable/button_background"
+            app:backgroundTint="@null"
+            android:layout_marginTop="30dp" />
+
+        <Button
+            android:id="@+id/joinGameButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/button_background"
+            app:backgroundTint="@null"
+            android:text="Join Game" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Color"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="116dp"
+            android:layout_gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp">
+
+            <ImageButton
+                android:id="@+id/buttonWhite"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="?android:attr/selectableItemBackground"
+                android:scaleType="fitCenter"
+                android:src="@drawable/light_king_piece_pressed"
+                android:layout_marginRight="16dp" />
+
+            <ImageButton
+                android:id="@+id/buttonBlack"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="?android:attr/selectableItemBackground"
+                android:scaleType="fitCenter"
+                android:src="@drawable/dark_king_piece" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/randomJoinButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Join Random Game"
+            android:background="@drawable/button_background"
+            app:backgroundTint="@null"
+            android:layout_marginTop="30dp" />
+    </LinearLayout>
+</LinearLayout>
