@@ -15,8 +15,8 @@ You can play against the computer, against a friend on the same phone, or online
 ## How the computer player works
 
 The easy level plays random moves.
-The medium and hard levels use the **Minimax** algorithm with **alpha-beta pruning**: the computer looks at its possible moves
-and your possible answers, and chooses the move with the best result. A king is worth more than a regular piece.
+Medium and hard use the **Minimax** algorithm with **alpha-beta pruning**: the computer looks at its possible moves
+and chooses the one with the best result. Medium looks one move ahead, and hard also looks at your answer. A king is worth more than a regular piece.
 
 The code is in [`CheckersAI.java`](MODEL/src/main/java/com/example/modle/CheckersAI.java).
 
@@ -36,7 +36,7 @@ The app opens with a login screen, so to play you need to connect your own Fireb
 
 1. Create a project in the [Firebase console](https://console.firebase.google.com/) and add an Android app to it.
    The package name must match `applicationId` in `app/build.gradle.kts`.
-2. Turn on Email/Password login and the databases the app uses (Firestore and Realtime Database).
+2. Turn on Email/Password login and Firestore.
 3. Replace `app/google-services.json` with your own file.
 4. Open the project in Android Studio and run it. It needs Android 5.0 or newer.
 
